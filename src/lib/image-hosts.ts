@@ -4,7 +4,7 @@
 
 export const IMAGE_DOMAINS = [
   'ruzovyslon.cz', 'desirel.cz', 'i00.eu', 'lovesexshop.cz', 'erosstar.cz', 'flagranti.cz', 'sexshop51.cz', 'sexshop.cz',
-  'vibratory.net', 'deeplove.cz', 'sexicekshop.cz', 'eroticcity.cz', 'intimfitness.cz', 'lekarnaave.cz', 'dialekarna.cz',
+  'vibratory.net', 'deeplove.cz', 'sexicekshop.cz', 'eroticcity.cz', 'willi.cz', 'intimfitness.cz', 'lekarnaave.cz', 'dialekarna.cz',
   'benu.cz', 'krasa.cz', 'drmax.cz', 'drmax.sk', 'cdn.shopify.com', 'notinoimg.com', 'vivantiscdn.net', 'vshcdn.net',
   'trenyrkarna.cz', 'lolipop.cz', 'rohlik.cz', 'knihydobrovsky.cz', 'vip-pradlo.cz', 'mojelekarna.cz', 'mrtns.sk',
   'kvelektro.cz', 'albi.cz', 'hubatacernoska.cz', 'actva.cz', 'xxxlutz.com', 'lekarnalemon.cz', 'lanotte.cz', 'rshop.sk',

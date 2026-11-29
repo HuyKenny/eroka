@@ -11,7 +11,7 @@ const NAMES: Record<string, string> = {
   'vip-pradlo.cz': 'VIP prádlo', 'albi.cz': 'Albi', 'mojelekarna.cz': 'Moje lékárna', 'martinus.cz': 'Martinus', '4kids.cz': '4kids',
   'kvelektro.cz': 'KV Elektro', 'xxxlutz.cz': 'XXXLutz', 'hubatacernoska.cz': 'Hubatá černoška', 'activa.cz': 'Activa',
   'sephora.cz': 'Sephora', 'myaustria.cz': 'MyAustria', 'rajhracky.cz': 'Ráj hraček', 'lanotte.cz': 'La Notte', 'baumax.cz': 'Baumax', 'aukro.cz': 'Aukro',
-  'benu.cz': 'BENU', 'krasa.cz': 'Krása.cz', 'dialekarna.cz': 'Dialékárna',
+  'benu.cz': 'BENU', 'krasa.cz': 'Krása.cz', 'dialekarna.cz': 'Dialékárna', 'willi.cz': 'Willi.cz',
 };
 export const shopName = (domain: string) => NAMES[domain] ?? domain;
 export const shopIcon = (domain: string) => `/wp-content/uploads/ce-logos/icon_${domain.replace(/\./g, '-')}.png`;

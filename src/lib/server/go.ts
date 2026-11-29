@@ -10,7 +10,7 @@ import { isLocal, type AppEnv } from './env';
 const DEFAULT_ALLOWED_HOSTS = [
   'go.dognet.com', 'ehub.cz', 'tracking.affiliateport.eu', 'anrdoezrs.net', 'jdoqocy.com', 'tkqlhce.com', 'dpbolvw.net', 'kqzyfj.com',
   'ruzovyslon.cz', 'sexshop.cz', 'sexshop51.cz', 'erosstar.cz', 'intimfitness.cz', 'desirel.cz', 'lovesexshop.cz', 'vibratory.net',
-  'flagranti.cz', 'deeplove.cz', 'sexicekshop.cz', 'lekarnaave.cz', 'dialekarna.cz', 'benu.cz', 'krasa.cz', 'eroticcity.cz',
+  'flagranti.cz', 'deeplove.cz', 'sexicekshop.cz', 'lekarnaave.cz', 'dialekarna.cz', 'benu.cz', 'krasa.cz', 'eroticcity.cz', 'willi.cz',
 ];
 
 function isSafeTarget(url: unknown, extra = ''): url is string {

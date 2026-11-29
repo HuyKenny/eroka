@@ -1,4 +1,4 @@
-// Partner feeds of eroka (former Content Egg modules Feed__1 … Feed__16). Feed URLs carry tokens → secrets
+// Partner feeds of eroka (former Content Egg modules Feed__1 … Feed__17). Feed URLs carry tokens → secrets
 // FEED_URL_<n> (scripts/set-feed-secrets.py reads credentials/.eroka-feeds.json). Deeplink prefixes and tracking
 // parameters are public (they are in every outgoing link) and live here.
 // Link rule = Content Egg: deeplink ? deeplink + encodeURIComponent(product URL) : product URL + tracking params.
@@ -31,6 +31,7 @@ export const FEEDS: FeedDef[] = [
   { id: 13, name: 'Intimfitness', domain: 'intimfitness.cz', format: 'heureka', deeplink: '', tracking: 'a_box=rbrcvpst' },
   { id: 14, name: 'ErosStar.cz', domain: 'erosstar.cz', format: 'google', deeplink: '', tracking: 'id=13929' },
   { id: 15, name: 'SexShop51', domain: 'sexshop51.cz', format: 'heureka', deeplink: '', tracking: 'a_box=rqvzbq9m&a_ch=eroka' },
+  { id: 17, name: 'Willi.cz', domain: 'willi.cz', format: 'google', deeplink: 'https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=5fedde9e&desturl=', tracking: '' },
   { id: 16, name: 'EroticCity.cz', domain: 'eroticcity.cz', format: 'heureka', deeplink: 'https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=fe04fe84&desturl=', tracking: '' },
 ];
 
