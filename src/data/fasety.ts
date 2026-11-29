@@ -83,6 +83,7 @@ export const FASETY: Faseta[] = [
   { slug: 'silikonove-vibratory', base: 'vibratory', name: 'Silikonové vibrátory', keyword: 'silikonové vibrátory', volume: 80, key: 'material', value: 'silikon' },
   { id: 3101, slug: 'kovove-analni-koliky', base: 'analni-koliky', name: 'Kovové anální kolíky', keyword: 'kovový anální kolík', volume: 120, key: 'material', value: 'kov', re: C.kov },
   { slug: 'analni-koliky-pro-muze', base: 'analni-koliky', name: 'Anální kolíky pro muže', keyword: 'anální kolík pro muže', volume: 140, key: 'pro', value: 'pro muže', re: /pro muže|pro muze|prostat/i },
+  { id: 3121, slug: 'prirazeci-vibratory', base: 'vibratory', name: 'Přirážecí vibrátory', keyword: 'přirážecí vibrátor', volume: 250, re: /přirážec|prirazec|thrust/i },
   { id: 3111, slug: 'vibracni-venusiny-kulicky', base: 'venusiny-kulicky', name: 'Vibrační venušiny kuličky', keyword: 'vibrační venušiny kuličky', volume: 130, key: 'vibrace', value: 'ano', re: /vibra/i },
   { slug: 'saci-masturbatory', base: 'umele-vaginy-a-masturbatory', name: 'Sací masturbátory', keyword: 'sací masturbátor', volume: 140, re: /sací|\bsaci\b|suction|sání|sani\b/i },
 ];

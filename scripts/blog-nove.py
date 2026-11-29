@@ -46,6 +46,13 @@ q = lambda s: "'" + str(s).replace("'", "''") + "'"
 
 
 def d1(sql=None, file=None):
+    if os.environ.get("STATIC_DB"):   # static build state (D1 was deleted 23. 11. 2026): local SQLite via scripts/static/d1local.py
+        sys.path.insert(0, str(APP / "scripts/static"))
+        import d1local
+        if sql:
+            return d1local.query(sql)
+        d1local.run_file(file)
+        return None
     cmd = ["npx", "wrangler", "d1", "execute", "DB", "--env", ENV, "--remote", "-y"] + (["--json", "--command", sql] if sql else ["--file", file])
     r = subprocess.run(cmd, cwd=APP, env=WENV, capture_output=True, text=True)
     if r.returncode:
