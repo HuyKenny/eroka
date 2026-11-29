@@ -33,6 +33,7 @@ export const FEEDS: FeedDef[] = [
   { id: 15, name: 'SexShop51', domain: 'sexshop51.cz', format: 'heureka', deeplink: '', tracking: 'a_box=rqvzbq9m&a_ch=eroka' },
   { id: 17, name: 'Willi.cz', domain: 'willi.cz', format: 'google', deeplink: 'https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=5fedde9e&desturl=', tracking: '' },
   { id: 16, name: 'EroticCity.cz', domain: 'eroticcity.cz', format: 'heureka', deeplink: 'https://ehub.cz/system/scripts/click.php?a_aid=052443b7&a_bid=fe04fe84&desturl=', tracking: '' },
+  { id: 18, name: 'Lolipop.cz', domain: 'lolipop.cz', format: 'google', deeplink: 'https://www.dpbolvw.net/click-100748782-17182650?url=', tracking: '' },
 ];
 
 export const feedKey = (f: FeedDef) => `Feed__${f.id}`;
