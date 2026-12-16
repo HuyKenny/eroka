@@ -132,6 +132,7 @@
    "rozlucka-se-svobodou"
   ],
   "eroticke-hry-pro-pary": [
+   "jak-rict-partnerovi-co-chcete-v-posteli",
    "jak-se-seznamit-a-flirtovat",
    "silvestr-pro-dva",
    "eroticke-darky-pro-pary-pod-stromecek",
@@ -662,7 +663,8 @@
   "kegelovy-cviky-panevni-dno": "Kegelovy cviky a posílení pánevního dna",
   "sex-pri-menstruaci": "Sex při menstruaci: je bezpečný?",
   "velikost-kondomu": "Velikost kondomu: jak ji změřit a vybrat",
-  "jak-vybrat-eroticke-pomucky": "Jak vybrat erotické pomůcky"
+  "jak-vybrat-eroticke-pomucky": "Jak vybrat erotické pomůcky",
+  "jak-rict-partnerovi-co-chcete-v-posteli": "Jak partnerovi říct, co chcete v posteli"
  },
  "clanek_kategorie": {
   "jaka-je-prumerna-velikost-penisu-konec-mytu-a-tipy-jak-z-nej-dostat-maximum": [
@@ -1327,6 +1329,11 @@
    "eroticke-pradlo",
    "eroticke-pomucky-pro-pary",
    "masazni-oleje"
+  ],
+  "jak-rict-partnerovi-co-chcete-v-posteli": [
+   "eroticke-hry-pro-pary",
+   "eroticka-pouta",
+   "masazni-oleje-a-svicky"
   ]
  },
  "souvisejici": {
@@ -1993,6 +2000,11 @@
    "eroticky-darek-pro-ni-k-vanocum",
    "adventni-kalendar-pro-pary",
    "eroticke-darky"
+  ],
+  "jak-rict-partnerovi-co-chcete-v-posteli": [
+   "jak-mluvit-s-partnerem-o-sexu-bez-trapasu-prakticky-pruvodce",
+   "otazky-pro-pary",
+   "bdsm-test"
   ]
  }
 }
