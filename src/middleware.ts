@@ -37,7 +37,8 @@ const LEGACY: Array<[RegExp, (m: RegExpExecArray) => string]> = [
   [/^\/product\/(.+)$/, (m) => '/' + m[1]!.split('/').filter(Boolean).pop() + '/'],
   [/^\/category\/(.+)$/, (m) => '/' + m[1]!.split('/').filter(Boolean).pop() + '/'],
   [/^\/brandstore\/([^/]+)\/?(.*)$/, (m) => '/znacka/' + m[1] + '/' + (m[2] ?? '')],
-  [/^\/produkt\/$/, () => '/'],
+  // WooCommerce shop base = all products → the broadest category, not the home page (404 audit 22. 12. 2026)
+  [/^\/produkt\/$/, () => '/eroticke-pomucky/'],
   [/^\/(shop|obchod|kosik|cart|checkout|pokladna|muj-ucet|my-account)\/?$/, () => '/'],
   [/^\/(feed\/)?atom\/?$/, () => '/feed/'],
   [/^\/comments\/feed\/?$/, () => '/feed/'],
@@ -46,7 +47,7 @@ const LEGACY: Array<[RegExp, (m: RegExpExecArray) => string]> = [
   // feeds once put the availability text into image URLs: /<product>/in stock/
   [/^\/([^/]+)\/in(?:%20| |\+)stock\/?$/i, (m) => '/' + m[1] + '/'],
   // WooCommerce shop pagination (~19k hits a month from old crawls, often with the theme's /null)
-  [/^\/produkt\/page\/\d+\/?$/, () => '/'],
+  [/^\/produkt\/page\/\d+\/?$/, () => '/eroticke-pomucky/'],
   // WordPress feeds of single objects/archives
   [/^\/(.+)\/feed\/?$/, (m) => '/' + m[1] + '/'],
   // front page slug and the WooCommerce shop base
