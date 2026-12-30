@@ -1214,5 +1214,21 @@
   "author": "Ron Lach",
   "query": "couple hugging window",
   "dhash": 3757273728321495622
+ },
+ "vyznani-lasky": {
+  "src": "pexels",
+  "photo": 6633075,
+  "page": "https://www.pexels.com/photo/twigs-an-envelope-and-a-note-taped-to-a-white-surface-6633075/",
+  "author": "Cup of  Couple",
+  "query": "handwritten love letter",
+  "dhash": 3762800609398527120
+ },
+ "valentynska-prani": {
+  "src": "pexels",
+  "photo": 6478862,
+  "page": "https://www.pexels.com/photo/white-envelopes-with-brown-heart-6478862/",
+  "author": "alleksana",
+  "query": "valentine card heart envelope",
+  "dhash": 7342194189497101817
  }
 }
